@@ -1,0 +1,11 @@
+[project]
+name = "django-bolt-boilerplate"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "celery[redis]>=5.6.3",
+    "django-bolt>=0.3.12",
+    "django-celery-results>=2.6.0",
+]
